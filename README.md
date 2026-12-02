@@ -1,6 +1,6 @@
 <!-- Replace YOUR_GITHUB_USERNAME and YOUR_EMAIL before publishing. -->
 
-<h1 align="center">Hi, I'm a Multidisciplinary Designer & Software Development Student</h1>
+<h1 align="center">Hi, I'm a Multidisciplinary Designer</h1>
 
 <p align="center">
   <em>Building at the intersection of visual design, branding, and software.</em><br>
