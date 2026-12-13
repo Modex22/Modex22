@@ -65,7 +65,10 @@ A few projects and experiments that reflect the areas I’m exploring.
 
 <!-- Set up a GitHub Action to generate output/github-contribution-grid-snake.svg before enabling this image. -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Modex22/Modex22/output/github-contribution-grid-snake.svg" alt="Contribution graph animation">
+  <img
+    src="https://raw.githubusercontent.com/Modex22/Modex22/output/github-contribution-grid-snake.svg"
+    alt="Contribution graph animation"
+  />
 </p>
 
 ## Connect
