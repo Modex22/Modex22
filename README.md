@@ -67,7 +67,7 @@ A few projects and experiments that reflect the areas I’m exploring.
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/Modex22/Modex22/output/github-contribution-grid-snake.svg"
-    alt="Contribution graph animation"
+    alt="GitHub Contribution Snake"
   />
 </p>
 
