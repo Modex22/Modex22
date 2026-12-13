@@ -74,9 +74,9 @@ A few projects and experiments that reflect the areas I’m exploring.
 ## Connect
 
 - **Email:** [olukoyamodex@gmail.com](mailto:olukoyamodex@gmail.com)
-- **Portfolio / design work:** [[portfolio](https://modesayo.up.railway.app/)]
-- **LinkedIn:** [Add your LinkedIn link]
-- **Instagram / Behance:** [Add your preferred creative profile]
+- **Portfolio** [[mysite](https://modexart.com)]
+- **LinkedIn:** [[Work](https://www.linkedin.com/in/olukoya-modesayo-8abb64244)]
+- **Instagram** [[insta](http://instagram.com/modex_art)]
 
 ---
 
